@@ -1,0 +1,6 @@
+{
+  "name": "PXP — Multi-Source Match & Parlay Intelligence",
+  "description": "Terminal riset pertandingan sepak bola lintas sumber, parsing & audit odds 1xBet, verifikasi klaim thread, dan kalkulasi parlay presisi dengan deteksi konflik SGP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
